@@ -1,6 +1,4 @@
 <html>
-<body>
-<!--StartFragment--><h1>🗣️ Git 컨벤션 가이드 (COMMIT, PR, ISSUE)</h1>
 <p>협업 효율을 높이고 일관된 작업 기록을 남기기 위해 아래와 같은 Git 컨벤션을 따릅니다.</p>
 <hr>
 <h2>✅ 커밋 메시지 작성 규칙</h2>
